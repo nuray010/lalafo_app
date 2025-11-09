@@ -1,0 +1,9 @@
+<form method="post">
+    <h1>Are you sure about it?</h1>
+
+    {% csrf_token %}
+
+    <button TYPE="submit">YEAH!</button>
+
+</form>
+<button href="{% url 'product_list' %}">NO!</button>
